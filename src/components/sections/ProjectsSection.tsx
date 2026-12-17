@@ -20,8 +20,11 @@ const ProjectsSection = () => {
   }> = [
     {
       ...t.projects.vieiraAi,
-      // Screens only, with no data: no clinic name, address, phone or people (test or real).
+      // No clinic name, address, phone or people (test or real): the dashboard screens come from the
+      // offline example mode, with neutral labels such as "Paciente 1" and made-up numbers.
       images: [
+        '/images/projects/vieira-ai/04-painel-agenda.jpg',
+        '/images/projects/vieira-ai/05-painel-visao-geral.jpg',
         '/images/projects/vieira-ai/01-portal.jpg',
         '/images/projects/vieira-ai/02-agendamento.jpg',
         '/images/projects/vieira-ai/03-dados-paciente.jpg',

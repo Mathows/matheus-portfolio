@@ -33,6 +33,13 @@ const ProjectsSection = () => {
       inProgress: true,
     },
     {
+      ...t.projects.vieira,
+      images: ['/images/projects/vieira-hero.jpg'],
+      tech: ['.NET 10', 'Blazor WASM', 'MudBlazor', 'EF Core', 'SQL Server', 'MailKit'],
+      github: '',
+      live: 'https://solutionsvieira.com.br/',
+    },
+    {
       ...t.projects.dima,
       images: [
         '/images/projects/dima/01-dashboard-overview.jpg',
@@ -43,13 +50,6 @@ const ProjectsSection = () => {
       tech: ['.NET 8', 'Blazor WASM', 'MudBlazor', 'EF Core', 'SQL Server', 'Stripe'],
       github: 'https://github.com/Mathows/dima-controle-financeiro',
       live: '',
-    },
-    {
-      ...t.projects.vieira,
-      images: ['/images/projects/vieira-hero.jpg'],
-      tech: ['.NET 10', 'Blazor WASM', 'MudBlazor', 'EF Core', 'SQL Server', 'MailKit'],
-      github: '',
-      live: 'https://solutionsvieira.com.br/',
     },
   ];
 

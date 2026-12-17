@@ -52,8 +52,8 @@ const Home = () => {
   const projects = [
     // Private repository: links to the project card on this page instead.
     { ...t.projects.vieiraAi, href: '#projetos' },
-    { ...t.projects.dima, href: 'https://github.com/Mathows/dima-controle-financeiro' },
     { ...t.projects.vieira, href: 'https://solutionsvieira.com.br/' },
+    { ...t.projects.dima, href: 'https://github.com/Mathows/dima-controle-financeiro' },
   ];
 
   const explore = [

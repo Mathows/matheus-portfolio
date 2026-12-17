@@ -7,7 +7,31 @@ import Section from './Section';
 const ProjectsSection = () => {
   const { t } = useLanguage();
 
-  const projects = [
+  const projects: Array<{
+    name: string;
+    category: string;
+    desc: string;
+    highlights: readonly string[];
+    images: string[];
+    tech: string[];
+    github: string;
+    live: string;
+    inProgress?: boolean;
+  }> = [
+    {
+      ...t.projects.vieiraAi,
+      // Screens only, with no data: no clinic name, address, phone or people (test or real).
+      images: [
+        '/images/projects/vieira-ai/01-portal.jpg',
+        '/images/projects/vieira-ai/02-agendamento.jpg',
+        '/images/projects/vieira-ai/03-dados-paciente.jpg',
+      ],
+      tech: ['.NET 10', 'Blazor WASM', 'PostgreSQL', 'Docker', 'Cloudflare', 'Render'],
+      // Private repository and test environment: no public link on purpose.
+      github: '',
+      live: '',
+      inProgress: true,
+    },
     {
       ...t.projects.dima,
       images: [
@@ -54,7 +78,7 @@ const ProjectsSection = () => {
                 </span>
                 <span className="h-1 w-1 bg-foreground-muted/40" />
                 <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-foreground-muted/70">
-                  {t.projects.statusDone}
+                  {project.inProgress ? t.projects.statusInProgress : t.projects.statusDone}
                 </span>
               </div>
 
@@ -94,7 +118,7 @@ const ProjectsSection = () => {
                   <ExternalLink className="h-4 w-4" strokeWidth={1.5} />
                   {t.projects.access}
                 </a>
-              ) : (
+              ) : project.github ? (
                 <a
                   href={project.github}
                   target="_blank"
@@ -104,7 +128,7 @@ const ProjectsSection = () => {
                   <Github className="h-4 w-4" strokeWidth={1.5} />
                   {t.projects.code}
                 </a>
-              )}
+              ) : null}
             </div>
           </motion.div>
         ))}

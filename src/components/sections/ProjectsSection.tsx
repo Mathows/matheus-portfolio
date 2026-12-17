@@ -26,7 +26,7 @@ const ProjectsSection = () => {
         '/images/projects/vieira-ai/02-agendamento.jpg',
         '/images/projects/vieira-ai/03-dados-paciente.jpg',
       ],
-      tech: ['.NET 10', 'Blazor WASM', 'PostgreSQL', 'Docker', 'Cloudflare', 'Render'],
+      tech: ['.NET 10', 'Blazor WASM', 'PostgreSQL', 'Supabase', 'Docker', 'Cloudflare', 'Render', 'xUnit'],
       // Private repository and test environment: no public link on purpose.
       github: '',
       live: '',

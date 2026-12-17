@@ -31,7 +31,9 @@ const otherSkills: Skill[] = [
   { name: 'React', icon: 'devicon-react-original' },
   { name: 'TypeScript', icon: 'devicon-typescript-plain' },
   { name: 'Java', icon: 'devicon-java-plain' },
+  { name: 'PostgreSQL', icon: 'devicon-postgresql-plain' },
   { name: 'Docker', icon: 'devicon-docker-plain' },
+  { name: 'Cloudflare', icon: 'devicon-cloudflare-plain' },
   { name: 'Git', icon: 'devicon-git-plain' },
 ];
 
@@ -48,8 +50,10 @@ const Home = () => {
   const { t } = useLanguage();
 
   const projects = [
+    // Private repository: links to the project card on this page instead.
+    { ...t.projects.vieiraAi, href: '#projetos' },
     { ...t.projects.dima, href: 'https://github.com/Mathows/dima-controle-financeiro' },
-    { ...t.projects.vieira, href: 'https://github.com/Mathows/vieira-solutions' },
+    { ...t.projects.vieira, href: 'https://solutionsvieira.com.br/' },
   ];
 
   const explore = [
@@ -162,7 +166,11 @@ const Home = () => {
             >
               {projects.map((project) => (
                 <li key={project.name}>
-                  <a href={project.href} target="_blank" rel="noopener noreferrer" className="group block">
+                  <a
+                    href={project.href}
+                    {...(project.href.startsWith('#') ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
+                    className="group block"
+                  >
                     <span className="link-underline flex items-center gap-1.5 text-[15px] text-foreground transition-colors duration-300 group-hover:text-gold-light">
                       {project.name}
                       <ArrowUpRight

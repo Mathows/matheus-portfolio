@@ -103,10 +103,11 @@ export const translations = {
         category: 'SaaS',
         desc: 'Online scheduling platform for clinics, with a management dashboard for staff and a portal where patients book appointments. The staging environment is live, with a custom domain and automated deployments.',
         highlights: [
-          'Clinic dashboard and patient portal in Blazor WebAssembly, deployed on Cloudflare Pages with per-environment configuration',
-          '.NET 10 API in a Docker container (minimal, non-root image), deployed automatically on every push',
-          'Custom domain with DNS and HTTPS on Cloudflare, plus a fix for a build failure caused by a platform change',
-          'Security: rate limiting by real client IP, strict CORS, and PostgreSQL with verified TLS and a least-privilege database user',
+          'Clinic dashboard and patient portal in Blazor WebAssembly, backed by a .NET 10 API and PostgreSQL',
+          'No double booking: the database itself rejects overlapping appointments, even under simultaneous requests',
+          "Each clinic's data isolated in two layers (API and Row-Level Security), with role-based access designed around Brazil's data protection law (LGPD)",
+          'Security tested in practice: an internal penetration test with 78 simulated attacks, all blocked after the fixes',
+          'Shipped with Docker (non-root image), Render and Cloudflare, with separate environments and automated deployments',
         ],
       },
       dima: {
@@ -301,10 +302,11 @@ export const translations = {
         category: 'SaaS',
         desc: 'Plataforma de agendamento online para clínicas, com painel de gestão para a equipe e portal para o paciente marcar consultas. O ambiente de teste já está publicado, com domínio próprio e deploy automático.',
         highlights: [
-          'Painel da clínica e portal do paciente em Blazor WebAssembly, publicados no Cloudflare Pages com configuração separada por ambiente',
-          'API .NET 10 em contêiner Docker (imagem enxuta, sem root), com deploy automático a cada push',
-          'Domínio próprio com DNS e HTTPS na Cloudflare, e correção de uma falha de build causada por mudança na plataforma',
-          'Segurança: limite de tentativas por IP real, CORS restrito e PostgreSQL com TLS verificado e usuário com permissões mínimas',
+          'Painel da clínica e portal do paciente em Blazor WebAssembly, com API .NET 10 e PostgreSQL',
+          'Agenda sem marcação dupla: o próprio banco recusa horários sobrepostos, mesmo em pedidos simultâneos',
+          'Dados isolados por clínica em duas camadas (API e Row-Level Security) e acesso por papel, pensado para a LGPD',
+          'Segurança testada na prática: teste de invasão interno com 78 ataques simulados, todos barrados após as correções',
+          'Publicação com Docker (imagem sem root), Render e Cloudflare, com ambientes separados e deploy automático',
         ],
       },
       dima: {

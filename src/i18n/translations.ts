@@ -137,12 +137,6 @@ export const translations = {
           ],
         },
       ],
-      approachTitle: 'How I work',
-      approach: [
-        'Measure before fixing: read the code, procedures and triggers, and only run read-only queries in production.',
-        'Small, reversible changes, with tests and rollback notes.',
-        'Translate technical problems into clear, step-by-step guidance for users.',
-      ],
       stackTitle: 'Stack at Titaniumfix',
     },
     projects: {
@@ -392,12 +386,6 @@ export const translations = {
             },
           ],
         },
-      ],
-      approachTitle: 'Como trabalho',
-      approach: [
-        'Medir antes de corrigir: leio o código, as procedures e os triggers, e só faço consultas de leitura em produção.',
-        'Mudanças pequenas e reversíveis, com testes e documentação para rollback.',
-        'Traduzo problemas técnicos em orientação clara, passo a passo, para os usuários.',
       ],
       stackTitle: 'Stack na Titaniumfix',
     },

@@ -60,16 +60,6 @@ const ExperienceSection = () => {
           </div>
         ))}
 
-        <h4 className={`mt-12 ${subheadingClass}`}>{exp.approachTitle}</h4>
-        <ul className="mt-4 space-y-3">
-          {exp.approach.map((item) => (
-            <li key={item} className="flex items-start gap-3 text-[15px] text-foreground-muted">
-              <span className="mt-2 h-1 w-1 flex-shrink-0 bg-metallic" />
-              <span>{item}</span>
-            </li>
-          ))}
-        </ul>
-
         <h4 className={`mt-12 ${subheadingClass}`}>{exp.stackTitle}</h4>
         <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
           {stack.map((tech) => (

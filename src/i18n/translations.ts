@@ -77,31 +77,66 @@ export const translations = {
       location: 'On-site',
       summary:
         "I develop and maintain the company's internal systems: an ERP covering the full commercial cycle (orders, inventory, finance and billing) and an integrated fiscal and financial platform for e-invoicing (NF-e), bank slips and receivables.",
-      sqlTitle: "SQL Server",
-      sql: [
+      blocks: [
         {
-          title: "Safe changes in production",
-          items: ["Transactions checked before COMMIT", "Optimistic concurrency control", "Audit trail", "Procedure rollback", "Least privilege"],
+          title: "C# and .NET",
+          areas: [
+            {
+              title: "Architecture and layers",
+              items: ["End-to-end features across layers (entity, DAL, validation and UI)", "Fluent mapping (NHibernate)", "Design patterns (generic CRUD, Singleton, Factory)", "Role-based business rules", "REST API integration", "Legacy modernization (COM)"],
+            },
+            {
+              title: "NHibernate and data access",
+              items: ["Session lifecycle", "ORM vs. procedure conflicts", "Procedures outside the ORM transaction", "CommandTimeout and retried operations"],
+            },
+            {
+              title: "UI (Web Forms)",
+              items: ["ASP.NET Web Forms and user controls", "DevExpress components", "JavaScript and CSS", "Responsive layout", "Input masks (DevExpress and AjaxControlToolkit)"],
+            },
+            {
+              title: "Reports (DevExpress XtraReports)",
+              items: ["Subreports (DataSource and DataMember)", "Legacy report migration", "Parameters, sorting and export"],
+            },
+            {
+              title: "Errors and troubleshooting",
+              items: ["Global exception handling (Global.asax)", "Trace listeners", "Database errors surfaced to users", "Browser debugging (JavaScript)", "Code review"],
+            },
+            {
+              title: "Fiscal rules and validation",
+              items: ["Alphanumeric CNPJ (validation, masking and storage)", "NF-e (e-invoicing)", "Brazilian Tax Reform", "UDI-DI traceability"],
+            },
+            {
+              title: "Process and security",
+              items: ["Git branch per task", "Review before merge", "Build and test before commit", "Per-environment configuration", "Security review (credentials, encryption, SQL injection)"],
+            },
+          ],
         },
         {
-          title: "Performance",
-          items: ["Set-based operations (MERGE … OUTPUT)", "Replacing cursors", "Parameter sniffing and OPTION (RECOMPILE)", "Procedure rewrites", "Temp tables and table variables", "Database-side paging"],
-        },
-        {
-          title: "Business rules in the database",
-          items: ["Triggers", "Database-generated data", "Rules in configuration and workflow tables"],
-        },
-        {
-          title: "Troubleshooting",
-          items: ["Schema reverse engineering", "Catalog views (sys.*, OBJECT_DEFINITION)", "Cross-database queries", "Locking and concurrency (sp_getapplock)", "ORM vs. procedure conflicts", "Data quality"],
-        },
-        {
-          title: "Queries and reports",
-          items: ["Conditional aggregation (SUM(CASE…))", "Data cleaning (TRY_CAST)", "Multiple result sets (DevExpress)"],
+          title: "SQL Server",
+          areas: [
+            {
+              title: "Safe changes in production",
+              items: ["Transactions checked before COMMIT", "Optimistic concurrency control", "Audit trail", "Procedure rollback", "Least privilege"],
+            },
+            {
+              title: "Performance",
+              items: ["Set-based operations (MERGE … OUTPUT)", "Replacing cursors", "Parameter sniffing and OPTION (RECOMPILE)", "Procedure rewrites", "Temp tables and table variables", "Database-side paging"],
+            },
+            {
+              title: "Business rules in the database",
+              items: ["Triggers", "Database-generated data", "Rules in configuration and workflow tables"],
+            },
+            {
+              title: "Troubleshooting",
+              items: ["Schema reverse engineering", "Catalog views (sys.*, OBJECT_DEFINITION)", "Cross-database queries", "Locking and concurrency (sp_getapplock)", "Data quality"],
+            },
+            {
+              title: "Queries and reports",
+              items: ["Conditional aggregation (SUM(CASE…))", "Data cleaning (TRY_CAST)", "Multiple result sets (DevExpress)"],
+            },
+          ],
         },
       ],
-      appTitle: "Application and integrations",
-      app: ["Exception handling", "REST API integration", "Legacy modernization (COM)", "NF-e and fiscal rules", "Alphanumeric CNPJ", "UDI-DI traceability", "Brazilian Tax Reform"],
       approachTitle: 'How I work',
       approach: [
         'Measure before fixing: read the code, procedures and triggers, and only run read-only queries in production.',
@@ -298,31 +333,66 @@ export const translations = {
       location: 'Presencial',
       summary:
         'Desenvolvo e mantenho os sistemas internos da empresa: um ERP que cobre todo o ciclo comercial (pedidos, estoque, financeiro e faturamento) e uma plataforma fiscal e financeira integrada para emissão de NF-e, boletos e contas a receber.',
-      sqlTitle: "SQL Server",
-      sql: [
+      blocks: [
         {
-          title: "Alterações seguras em produção",
-          items: ["Transações com conferência antes do COMMIT", "Controle de concorrência otimista", "Trilha de auditoria", "Rollback de procedures", "Mínimo privilégio"],
+          title: "C# e .NET",
+          areas: [
+            {
+              title: "Arquitetura e camadas",
+              items: ["Features completas em camadas (entidade, DAL, validação e tela)", "Mapeamento Fluent (NHibernate)", "Padrões de projeto (CRUD genérico, Singleton, Factory)", "Regras de negócio por perfil de usuário", "Integração com APIs REST", "Modernização de legado (COM)"],
+            },
+            {
+              title: "NHibernate e acesso a dados",
+              items: ["Ciclo de vida da sessão", "Conflitos entre ORM e procedures", "Procedures fora da transação do ORM", "CommandTimeout e operações repetidas"],
+            },
+            {
+              title: "Interface (Web Forms)",
+              items: ["ASP.NET Web Forms e user controls", "Componentes DevExpress", "JavaScript e CSS", "Layout responsivo", "Máscaras de entrada (DevExpress e AjaxControlToolkit)"],
+            },
+            {
+              title: "Relatórios (DevExpress XtraReports)",
+              items: ["Subreports (DataSource e DataMember)", "Migração de relatórios legados", "Parâmetros, ordenação e exportação"],
+            },
+            {
+              title: "Erros e diagnóstico",
+              items: ["Tratamento global de exceções (Global.asax)", "Trace listeners", "Erros do banco exibidos ao usuário", "Depuração no navegador (JavaScript)", "Revisão de código"],
+            },
+            {
+              title: "Regras fiscais e validação",
+              items: ["CNPJ alfanumérico (validação, máscara e persistência)", "NF-e", "Reforma Tributária", "Rastreabilidade UDI-DI"],
+            },
+            {
+              title: "Processo e segurança",
+              items: ["Git com branch por tarefa", "Revisão antes do merge", "Build e testes antes do commit", "Configuração por ambiente", "Revisão de segurança (credenciais, criptografia, SQL injection)"],
+            },
+          ],
         },
         {
-          title: "Performance",
-          items: ["Operações em lote (MERGE … OUTPUT)", "Substituição de cursores", "Parameter sniffing e OPTION (RECOMPILE)", "Reescrita de procedures", "Tabelas temporárias e variáveis de tabela", "Paginação no banco"],
-        },
-        {
-          title: "Regras de negócio no banco",
-          items: ["Triggers", "Dados gerados pelo banco", "Regras em tabelas de configuração e workflow"],
-        },
-        {
-          title: "Diagnóstico",
-          items: ["Engenharia reversa de esquemas", "Catalog views (sys.*, OBJECT_DEFINITION)", "Consultas entre bancos", "Travas e concorrência (sp_getapplock)", "Conflitos entre ORM e procedures", "Qualidade de dados"],
-        },
-        {
-          title: "Consultas e relatórios",
-          items: ["Agregação condicional (SUM(CASE…))", "Limpeza de dados (TRY_CAST)", "Múltiplos result sets (DevExpress)"],
+          title: "SQL Server",
+          areas: [
+            {
+              title: "Alterações seguras em produção",
+              items: ["Transações com conferência antes do COMMIT", "Controle de concorrência otimista", "Trilha de auditoria", "Rollback de procedures", "Mínimo privilégio"],
+            },
+            {
+              title: "Performance",
+              items: ["Operações em lote (MERGE … OUTPUT)", "Substituição de cursores", "Parameter sniffing e OPTION (RECOMPILE)", "Reescrita de procedures", "Tabelas temporárias e variáveis de tabela", "Paginação no banco"],
+            },
+            {
+              title: "Regras de negócio no banco",
+              items: ["Triggers", "Dados gerados pelo banco", "Regras em tabelas de configuração e workflow"],
+            },
+            {
+              title: "Diagnóstico",
+              items: ["Engenharia reversa de esquemas", "Catalog views (sys.*, OBJECT_DEFINITION)", "Consultas entre bancos", "Travas e concorrência (sp_getapplock)", "Qualidade de dados"],
+            },
+            {
+              title: "Consultas e relatórios",
+              items: ["Agregação condicional (SUM(CASE…))", "Limpeza de dados (TRY_CAST)", "Múltiplos result sets (DevExpress)"],
+            },
+          ],
         },
       ],
-      appTitle: "Aplicação e integrações",
-      app: ["Tratamento de exceções", "Integração com APIs REST", "Modernização de legado (COM)", "NF-e e regras fiscais", "CNPJ alfanumérico", "Rastreabilidade UDI-DI", "Reforma Tributária"],
       approachTitle: 'Como trabalho',
       approach: [
         'Medir antes de corrigir: leio o código, as procedures e os triggers, e só faço consultas de leitura em produção.',

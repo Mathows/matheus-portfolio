@@ -40,30 +40,25 @@ const ExperienceSection = () => {
           {exp.summary}
         </p>
 
-        <h4 className={`mt-12 ${subheadingClass}`}>{exp.sqlTitle}</h4>
-        <div className="mt-5 grid grid-cols-1 gap-x-10 gap-y-7 md:grid-cols-2">
-          {exp.sql.map((area) => (
-            <div key={area.title}>
-              <p className="text-[15px] text-foreground">{area.title}</p>
-              <ul className="mt-3 flex flex-wrap gap-2">
-                {area.items.map((item) => (
-                  <li key={item} className={chipClass}>
-                    {item}
-                  </li>
-                ))}
-              </ul>
+        {exp.blocks.map((block) => (
+          <div key={block.title}>
+            <h4 className={`mt-12 ${subheadingClass}`}>{block.title}</h4>
+            <div className="mt-5 grid grid-cols-1 gap-x-10 gap-y-7 md:grid-cols-2">
+              {block.areas.map((area) => (
+                <div key={area.title}>
+                  <p className="text-[15px] text-foreground">{area.title}</p>
+                  <ul className="mt-3 flex flex-wrap gap-2">
+                    {area.items.map((item) => (
+                      <li key={item} className={chipClass}>
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
             </div>
-          ))}
-        </div>
-
-        <h4 className={`mt-12 ${subheadingClass}`}>{exp.appTitle}</h4>
-        <ul className="mt-4 flex flex-wrap gap-2">
-          {exp.app.map((item) => (
-            <li key={item} className={chipClass}>
-              {item}
-            </li>
-          ))}
-        </ul>
+          </div>
+        ))}
 
         <h4 className={`mt-12 ${subheadingClass}`}>{exp.approachTitle}</h4>
         <ul className="mt-4 space-y-3">

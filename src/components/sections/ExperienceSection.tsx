@@ -37,20 +37,6 @@ const ExperienceSection = () => {
           {exp.summary}
         </p>
 
-        {/* Key numbers */}
-        <dl className="mt-10 grid max-w-3xl grid-cols-3 gap-6">
-          {exp.stats.map((stat) => (
-            <div key={stat.label}>
-              <dt className="text-metallic text-3xl font-extralight tracking-tight sm:text-4xl">
-                {stat.value}
-              </dt>
-              <dd className="mt-1 font-mono text-[10px] uppercase tracking-wider text-foreground-muted/80 sm:text-[11px]">
-                {stat.label}
-              </dd>
-            </div>
-          ))}
-        </dl>
-
         <h4 className={`mt-12 ${subheadingClass}`}>{exp.highlightsTitle}</h4>
         <ul className="mt-5 grid grid-cols-1 gap-x-10 gap-y-6 md:grid-cols-2">
           {exp.highlights.map((item) => (

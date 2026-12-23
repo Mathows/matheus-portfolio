@@ -171,6 +171,18 @@ export const translations = {
           'Full stack: Blazor WebAssembly SPA + .NET 8 API + EF Core + SQL Server',
         ],
       },
+      alvorada: {
+        name: "Alvorada Coffee — Café Website (concept)",
+        category: "Web",
+        desc: "Concept website for a fictional specialty coffee shop, with a scroll-driven opening, a filterable menu and table booking. Live on Cloudflare Pages.",
+        highlights: [
+          "Cinematic opening: the video becomes a sequence of frames drawn on canvas as you scroll, with separate desktop and mobile versions",
+          "Menu filtered by category and a booking form with email delivery and a WhatsApp shortcut (demo mode)",
+          "Performance: the animation only runs when needed, WebP images, long-lived caching, and support for reduced-motion settings",
+          "Media pipeline in Node.js (FFmpeg and Sharp) that extracts and optimizes the video frames; photos generated with AI",
+          ".NET 10 back end under construction, starting with the menu and bookings",
+        ],
+      },
       vieira: {
         name: 'Vieira Solutions',
         category: 'Web',
@@ -425,6 +437,18 @@ export const translations = {
           'Dashboard interativo com gráficos mensais (receitas x despesas, por categoria)',
           'Plano premium com integração real de pagamentos via Stripe',
           'Full stack: SPA em Blazor WebAssembly + API .NET 8 + EF Core + SQL Server',
+        ],
+      },
+      alvorada: {
+        name: "Alvorada Coffee — Site de Cafeteria (conceito)",
+        category: "Web",
+        desc: "Projeto conceitual de site para uma cafeteria fictícia de cafés especiais, com abertura animada pela rolagem, cardápio com filtro e reserva de mesa. Publicado no Cloudflare Pages.",
+        highlights: [
+          "Abertura cinematográfica: o vídeo vira uma sequência de quadros desenhados em canvas conforme a rolagem, com versões para computador e celular",
+          "Cardápio com filtro por categoria e formulário de reserva com envio por e-mail e atalho para o WhatsApp (modo demonstração)",
+          "Performance: a animação só roda quando necessário, imagens WebP, cache longo e respeito a quem prefere menos movimento",
+          "Pipeline de mídia em Node.js (FFmpeg e Sharp) que extrai e otimiza os quadros do vídeo; fotos geradas com IA",
+          "Back-end em .NET 10 em construção, começando pelo cardápio e pelas reservas",
         ],
       },
       vieira: {

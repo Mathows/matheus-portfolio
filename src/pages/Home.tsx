@@ -54,6 +54,7 @@ const Home = () => {
     // Private repository: links to the project card on this page instead.
     { ...t.projects.vieiraAi, href: '#projetos' },
     { ...t.projects.vieira, href: 'https://solutionsvieira.com.br/' },
+    { ...t.projects.alvorada, href: 'https://alvorada-coffee.pages.dev/' },
     { ...t.projects.dima, href: 'https://github.com/Mathows/dima-controle-financeiro' },
   ];
 

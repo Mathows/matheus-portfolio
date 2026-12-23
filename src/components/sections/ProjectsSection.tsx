@@ -43,6 +43,21 @@ const ProjectsSection = () => {
       live: 'https://solutionsvieira.com.br/',
     },
     {
+      ...t.projects.alvorada,
+      // Concept site: the shots skip the fictional testimonials and rating.
+      images: [
+        '/images/projects/alvorada-coffee/01-abertura.jpg',
+        '/images/projects/alvorada-coffee/02-moagem.jpg',
+        '/images/projects/alvorada-coffee/03-cardapio.jpg',
+        '/images/projects/alvorada-coffee/04-metodos.jpg',
+        '/images/projects/alvorada-coffee/05-reserva.jpg',
+      ],
+      tech: ['HTML', 'CSS', 'JavaScript', 'Canvas', 'Node.js', 'FFmpeg', 'Cloudflare Pages', '.NET 10'],
+      github: 'https://github.com/Mathows/alvorada-coffee',
+      live: 'https://alvorada-coffee.pages.dev/',
+      inProgress: true,
+    },
+    {
       ...t.projects.dima,
       images: [
         '/images/projects/dima/01-dashboard-overview.jpg',

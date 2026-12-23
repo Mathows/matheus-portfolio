@@ -77,32 +77,31 @@ export const translations = {
       location: 'On-site',
       summary:
         "I develop and maintain the company's internal systems: an ERP covering the full commercial cycle (orders, inventory, finance and billing) and an integrated fiscal and financial platform for e-invoicing (NF-e), bank slips and receivables.",
-      highlights: [
+      sqlTitle: "SQL Server",
+      sql: [
         {
-          title: 'SQL Server performance tuning',
-          desc: "I replace row-by-row processing (cursors) with set-based operations such as MERGE … OUTPUT, and move paging and sorting into the database with typed stored procedures. Example: a critical routine went from ~87 s to 1.1 s.",
+          title: "Safe changes in production",
+          items: ["Transactions checked before COMMIT", "Optimistic concurrency control", "Audit trail", "Procedure rollback", "Least privilege"],
         },
         {
-          title: 'Concurrency and data integrity',
-          desc: "I trace duplicate records caused by timeouts and retried operations, and prevent them with database locks (sp_getapplock) and UI safeguards.",
+          title: "Performance",
+          items: ["Set-based operations (MERGE … OUTPUT)", "Replacing cursors", "Parameter sniffing and OPTION (RECOMPILE)", "Procedure rewrites", "Temp tables and table variables", "Database-side paging"],
         },
         {
-          title: 'Production troubleshooting',
-          desc: "I trace intermittent bugs to the root cause, including ORM issues such as a stale NHibernate session, and validate each fix with test scenarios before release.",
+          title: "Business rules in the database",
+          items: ["Triggers", "Database-generated data", "Rules in configuration and workflow tables"],
         },
         {
-          title: 'Error handling and diagnostics',
-          desc: "I make the data layer keep the original exception and stack trace, so failures can be diagnosed quickly instead of guessed at.",
+          title: "Troubleshooting",
+          items: ["Schema reverse engineering", "Catalog views (sys.*, OBJECT_DEFINITION)", "Cross-database queries", "Locking and concurrency (sp_getapplock)", "ORM vs. procedure conflicts", "Data quality"],
         },
         {
-          title: 'Legacy modernization and integrations',
-          desc: "I replace legacy components, such as COM, with REST API integrations.",
-        },
-        {
-          title: 'Fiscal and regulatory rules',
-          desc: "I turn regulations into requirements and code: alphanumeric CNPJ (IN RFB 2.229/2024), UDI-DI traceability and the Tax Reform rules for NF-e returns (NT 2025.002).",
+          title: "Queries and reports",
+          items: ["Conditional aggregation (SUM(CASE…))", "Data cleaning (TRY_CAST)", "Multiple result sets (DevExpress)"],
         },
       ],
+      appTitle: "Application and integrations",
+      app: ["Exception handling", "REST API integration", "Legacy modernization (COM)", "NF-e and fiscal rules", "Alphanumeric CNPJ", "UDI-DI traceability", "Brazilian Tax Reform"],
       approachTitle: 'How I work',
       approach: [
         'Measure before fixing: read the code, procedures and triggers, and only run read-only queries in production.',
@@ -299,32 +298,31 @@ export const translations = {
       location: 'Presencial',
       summary:
         'Desenvolvo e mantenho os sistemas internos da empresa: um ERP que cobre todo o ciclo comercial (pedidos, estoque, financeiro e faturamento) e uma plataforma fiscal e financeira integrada para emissão de NF-e, boletos e contas a receber.',
-      highlights: [
+      sqlTitle: "SQL Server",
+      sql: [
         {
-          title: 'Otimização de SQL Server',
-          desc: "Troco processamento linha a linha (cursores) por operações em lote, como MERGE … OUTPUT, e levo paginação e ordenação para o banco com stored procedures tipadas. Exemplo: uma rotina crítica caiu de ~87 s para 1,1 s.",
+          title: "Alterações seguras em produção",
+          items: ["Transações com conferência antes do COMMIT", "Controle de concorrência otimista", "Trilha de auditoria", "Rollback de procedures", "Mínimo privilégio"],
         },
         {
-          title: 'Concorrência e integridade de dados',
-          desc: "Identifico registros duplicados causados por timeouts e operações repetidas, e previno com travas no banco (sp_getapplock) e na interface.",
+          title: "Performance",
+          items: ["Operações em lote (MERGE … OUTPUT)", "Substituição de cursores", "Parameter sniffing e OPTION (RECOMPILE)", "Reescrita de procedures", "Tabelas temporárias e variáveis de tabela", "Paginação no banco"],
         },
         {
-          title: 'Diagnóstico em produção',
-          desc: "Rastreio bugs intermitentes até a causa raiz, inclusive no ORM, como uma sessão desatualizada do NHibernate, e valido cada correção com cenários de teste antes de publicar.",
+          title: "Regras de negócio no banco",
+          items: ["Triggers", "Dados gerados pelo banco", "Regras em tabelas de configuração e workflow"],
         },
         {
-          title: 'Tratamento de erros',
-          desc: "Faço a camada de dados preservar a exceção original e o stack trace, para que as falhas sejam diagnosticadas rápido, sem adivinhação.",
+          title: "Diagnóstico",
+          items: ["Engenharia reversa de esquemas", "Catalog views (sys.*, OBJECT_DEFINITION)", "Consultas entre bancos", "Travas e concorrência (sp_getapplock)", "Conflitos entre ORM e procedures", "Qualidade de dados"],
         },
         {
-          title: 'Modernização de legado e integrações',
-          desc: "Substituo componentes legados, como COM, por integrações com APIs REST.",
-        },
-        {
-          title: 'Regras fiscais e regulatórias',
-          desc: "Transformo normas em requisitos e código: CNPJ alfanumérico (IN RFB 2.229/2024), rastreabilidade UDI-DI e regras da Reforma Tributária para NF-e de devolução (NT 2025.002).",
+          title: "Consultas e relatórios",
+          items: ["Agregação condicional (SUM(CASE…))", "Limpeza de dados (TRY_CAST)", "Múltiplos result sets (DevExpress)"],
         },
       ],
+      appTitle: "Aplicação e integrações",
+      app: ["Tratamento de exceções", "Integração com APIs REST", "Modernização de legado (COM)", "NF-e e regras fiscais", "CNPJ alfanumérico", "Rastreabilidade UDI-DI", "Reforma Tributária"],
       approachTitle: 'Como trabalho',
       approach: [
         'Medir antes de corrigir: leio o código, as procedures e os triggers, e só faço consultas de leitura em produção.',

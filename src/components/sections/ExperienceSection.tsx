@@ -19,6 +19,9 @@ const ExperienceSection = () => {
   const exp = t.experience;
 
   const subheadingClass = 'font-mono text-xs uppercase tracking-[0.25em] text-foreground-muted';
+  // Same pill style as the Skills section
+  const chipClass =
+    'rounded-full border border-border/60 px-3 py-1 text-[13px] leading-snug text-foreground-muted transition-colors duration-300 hover:border-gold/60 hover:text-foreground';
 
   return (
     <Section id="experiencia" title={exp.title}>
@@ -37,14 +40,27 @@ const ExperienceSection = () => {
           {exp.summary}
         </p>
 
-        <ul className="mt-10 grid grid-cols-1 gap-x-10 gap-y-6 md:grid-cols-2">
-          {exp.highlights.map((item) => (
-            <li key={item.title} className="flex items-start gap-3">
-              <span className="mt-2.5 h-1 w-1 flex-shrink-0 bg-metallic" />
-              <div>
-                <p className="text-[15px] text-foreground">{item.title}</p>
-                <p className="mt-1 text-[14px] leading-relaxed text-foreground-muted">{item.desc}</p>
-              </div>
+        <h4 className={`mt-12 ${subheadingClass}`}>{exp.sqlTitle}</h4>
+        <div className="mt-5 grid grid-cols-1 gap-x-10 gap-y-7 md:grid-cols-2">
+          {exp.sql.map((area) => (
+            <div key={area.title}>
+              <p className="text-[15px] text-foreground">{area.title}</p>
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {area.items.map((item) => (
+                  <li key={item} className={chipClass}>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+
+        <h4 className={`mt-12 ${subheadingClass}`}>{exp.appTitle}</h4>
+        <ul className="mt-4 flex flex-wrap gap-2">
+          {exp.app.map((item) => (
+            <li key={item} className={chipClass}>
+              {item}
             </li>
           ))}
         </ul>

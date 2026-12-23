@@ -77,7 +77,6 @@ export const translations = {
       location: 'On-site',
       summary:
         "I develop and maintain the company's internal systems: an ERP covering the full commercial cycle (orders, inventory, finance and billing) and an integrated fiscal and financial platform for e-invoicing (NF-e), bank slips and receivables.",
-      highlightsTitle: 'Skills',
       highlights: [
         {
           title: 'SQL Server performance tuning',
@@ -300,7 +299,6 @@ export const translations = {
       location: 'Presencial',
       summary:
         'Desenvolvo e mantenho os sistemas internos da empresa: um ERP que cobre todo o ciclo comercial (pedidos, estoque, financeiro e faturamento) e uma plataforma fiscal e financeira integrada para emissão de NF-e, boletos e contas a receber.',
-      highlightsTitle: 'Competências',
       highlights: [
         {
           title: 'Otimização de SQL Server',

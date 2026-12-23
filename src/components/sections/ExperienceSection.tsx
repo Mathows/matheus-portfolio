@@ -37,8 +37,7 @@ const ExperienceSection = () => {
           {exp.summary}
         </p>
 
-        <h4 className={`mt-12 ${subheadingClass}`}>{exp.highlightsTitle}</h4>
-        <ul className="mt-5 grid grid-cols-1 gap-x-10 gap-y-6 md:grid-cols-2">
+        <ul className="mt-10 grid grid-cols-1 gap-x-10 gap-y-6 md:grid-cols-2">
           {exp.highlights.map((item) => (
             <li key={item.title} className="flex items-start gap-3">
               <span className="mt-2.5 h-1 w-1 flex-shrink-0 bg-metallic" />

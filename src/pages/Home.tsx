@@ -4,6 +4,7 @@ import { useLanguage } from '@/i18n/LanguageContext';
 import CornerBrackets from '@/components/CornerBrackets';
 import SiteHeader from '@/components/SiteHeader';
 import AboutSection from '@/components/sections/AboutSection';
+import SkillsSection from '@/components/sections/SkillsSection';
 import ExperienceSection from '@/components/sections/ExperienceSection';
 import ProjectsSection from '@/components/sections/ProjectsSection';
 import CoursesSection from '@/components/sections/CoursesSection';
@@ -57,6 +58,7 @@ const Home = () => {
   ];
 
   const explore = [
+    { label: t.links.skills, href: '#competencias' },
     { label: t.links.experience, href: '#experiencia' },
     { label: t.links.courses, href: '#cursos' },
     { label: t.links.contact, href: '#contato' },
@@ -238,6 +240,7 @@ const Home = () => {
 
       {/* Scrolling sections (old model order) */}
       <AboutSection />
+      <SkillsSection />
       <ExperienceSection />
       <ProjectsSection />
       <CoursesSection />

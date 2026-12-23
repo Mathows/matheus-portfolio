@@ -12,6 +12,7 @@ export const translations = {
     nav: { back: 'Back to home' },
     links: {
       about: 'About',
+      skills: 'Skills',
       experience: 'Experience',
       projects: 'Projects',
       courses: 'Education',
@@ -36,7 +37,37 @@ export const translations = {
       body1:
         'I started in 2022 maintaining legacy systems and found out I enjoy exactly the hard part: tracking down the root cause of a bug, understanding a business rule in depth and turning a slow routine into an instant one.',
       body2:
-        "I feel at home in the .NET ecosystem — C#, ASP.NET, Entity Framework and NHibernate — and in relational databases, especially SQL Server: data modeling, stored procedures, query tuning and diagnosing concurrency issues. Today I bring that foundation to modern projects with .NET and Blazor.",
+        "I feel at home in the .NET ecosystem — C#, ASP.NET, Entity Framework and NHibernate — and in relational databases, especially SQL Server: data modeling, stored procedures, query tuning and diagnosing concurrency issues. Today I bring that foundation to modern projects with .NET 10, Blazor and PostgreSQL, and I also take care of shipping and running them: Docker, Cloudflare, monitoring and security.",
+    },
+    skills: {
+      title: 'Skills',
+      subtitle: 'What I use to build, ship and keep systems running.',
+      groups: [
+        {
+          title: 'Backend',
+          items: ['C#', '.NET / ASP.NET Core Web API', 'Entity Framework Core', 'NHibernate', 'Dapper', 'SignalR (real time)', 'Background jobs (outbox pattern)'],
+        },
+        {
+          title: 'Frontend',
+          items: ['Blazor WebAssembly', 'MudBlazor', 'React', 'TypeScript', 'Tailwind CSS'],
+        },
+        {
+          title: 'Databases',
+          items: ['SQL Server (T-SQL, stored procedures, query tuning)', 'PostgreSQL', 'Supabase', 'Data modeling', 'Concurrency and locking'],
+        },
+        {
+          title: 'Cloud & DevOps',
+          items: ['Docker', 'Cloudflare (DNS, Pages, HTTPS)', 'Render', 'Azure', 'Automated deployments', 'Git & GitHub (branch → QA → production)', 'Uptime monitoring (UptimeRobot)'],
+        },
+        {
+          title: 'Security',
+          items: ['Row-Level Security (multi-tenant)', 'JWT authentication', 'Rate limiting & CORS', 'Security headers (HSTS, CSP)', 'Secrets management', 'LGPD-oriented design', 'Internal penetration testing'],
+        },
+        {
+          title: 'Quality & more',
+          items: ['Unit testing (xUnit)', 'Root cause analysis', 'Performance tuning', '.NET MAUI', 'Java'],
+        },
+      ],
     },
     experience: {
       title: 'Experience',
@@ -107,7 +138,8 @@ export const translations = {
           'No double booking: the database itself rejects overlapping appointments, even under simultaneous requests',
           "Each clinic's data isolated in two layers (API and Row-Level Security), with role-based access designed around Brazil's data protection law (LGPD)",
           'Security tested in practice: an internal penetration test with 78 simulated attacks, all blocked after the fixes',
-          'Shipped with Docker (non-root image), Render and Cloudflare, with separate environments and automated deployments',
+          'Shipped with Docker (non-root image), Render and Cloudflare Pages, with separate staging and production environments and automated deployments on every commit',
+          'Hardened infrastructure: DNS and HTTPS on Cloudflare, HSTS, security headers on the API (CSP, nosniff) and 24/7 uptime monitoring with e-mail alerts (UptimeRobot)',
         ],
       },
       dima: {
@@ -129,6 +161,7 @@ export const translations = {
           'Contact form that stores leads in the database',
           'Automated notification and auto-reply e-mails (MailKit)',
           'Direct WhatsApp redirect for fast lead contact',
+          'Hosted on Cloudflare Pages with a custom domain, enforced HTTPS and HSTS',
           'Full stack: Blazor WebAssembly + .NET 10 API + EF Core + SQL Server',
         ],
       },
@@ -211,6 +244,7 @@ export const translations = {
     nav: { back: 'Voltar ao início' },
     links: {
       about: 'Sobre',
+      skills: 'Competências',
       experience: 'Experiência',
       projects: 'Projetos',
       courses: 'Formação',
@@ -235,7 +269,37 @@ export const translations = {
       body1:
         'Comecei em 2022 mantendo sistemas legados e descobri que gosto justamente da parte difícil: investigar a causa de um bug, entender a fundo uma regra de negócio e transformar uma rotina lenta em instantânea.',
       body2:
-        'Me sinto em casa no ecossistema .NET — C#, ASP.NET, Entity Framework e NHibernate — e em bancos de dados relacionais, especialmente SQL Server: modelagem, stored procedures, otimização de consultas e diagnóstico de problemas de concorrência. Hoje levo essa base para projetos modernos com .NET e Blazor.',
+        'Me sinto em casa no ecossistema .NET — C#, ASP.NET, Entity Framework e NHibernate — e em bancos de dados relacionais, especialmente SQL Server: modelagem, stored procedures, otimização de consultas e diagnóstico de problemas de concorrência. Hoje levo essa base para projetos modernos com .NET 10, Blazor e PostgreSQL, cuidando também da publicação e da operação: Docker, Cloudflare, monitoramento e segurança.',
+    },
+    skills: {
+      title: 'Competências',
+      subtitle: 'O que uso para construir, publicar e manter sistemas no ar.',
+      groups: [
+        {
+          title: 'Backend',
+          items: ['C#', '.NET / ASP.NET Core Web API', 'Entity Framework Core', 'NHibernate', 'Dapper', 'SignalR (tempo real)', 'Processos em segundo plano (padrão outbox)'],
+        },
+        {
+          title: 'Frontend',
+          items: ['Blazor WebAssembly', 'MudBlazor', 'React', 'TypeScript', 'Tailwind CSS'],
+        },
+        {
+          title: 'Banco de dados',
+          items: ['SQL Server (T-SQL, stored procedures, otimização)', 'PostgreSQL', 'Supabase', 'Modelagem de dados', 'Concorrência e travas'],
+        },
+        {
+          title: 'Cloud & DevOps',
+          items: ['Docker', 'Cloudflare (DNS, Pages, HTTPS)', 'Render', 'Azure', 'Deploy automático', 'Git & GitHub (branch → QA → produção)', 'Monitoramento (UptimeRobot)'],
+        },
+        {
+          title: 'Segurança',
+          items: ['Row-Level Security (multi-tenant)', 'Autenticação JWT', 'Rate limiting e CORS', 'Cabeçalhos de segurança (HSTS, CSP)', 'Gestão de segredos', 'Projeto pensado para a LGPD', 'Teste de invasão interno'],
+        },
+        {
+          title: 'Qualidade e outras',
+          items: ['Testes de unidade (xUnit)', 'Análise de causa raiz', 'Otimização de performance', '.NET MAUI', 'Java'],
+        },
+      ],
     },
     experience: {
       title: 'Experiência',
@@ -306,7 +370,8 @@ export const translations = {
           'Agenda sem marcação dupla: o próprio banco recusa horários sobrepostos, mesmo em pedidos simultâneos',
           'Dados isolados por clínica em duas camadas (API e Row-Level Security) e acesso por papel, pensado para a LGPD',
           'Segurança testada na prática: teste de invasão interno com 78 ataques simulados, todos barrados após as correções',
-          'Publicação com Docker (imagem sem root), Render e Cloudflare, com ambientes separados e deploy automático',
+          'Publicação com Docker (imagem sem root), Render e Cloudflare Pages, com ambientes de teste e produção separados e deploy automático a cada commit',
+          'Infraestrutura protegida: DNS e HTTPS na Cloudflare, HSTS, cabeçalhos de segurança na API (CSP, nosniff) e monitoramento 24h com alerta por e-mail (UptimeRobot)',
         ],
       },
       dima: {
@@ -328,6 +393,7 @@ export const translations = {
           'Formulário de contato que registra os leads no banco de dados',
           'E-mails automáticos de notificação e auto-resposta (MailKit)',
           'Redirecionamento direto para o WhatsApp para contato rápido',
+          'Hospedado na Cloudflare Pages com domínio próprio, HTTPS obrigatório e HSTS',
           'Full stack: Blazor WebAssembly + API .NET 10 + EF Core + SQL Server',
         ],
       },
@@ -403,4 +469,6 @@ export const translations = {
   },
 } as const;
 
-export type Translation = (typeof translations)['en'];
+// Union of both languages: each one keeps its own literal strings, so assigning
+// translations[lang] type-checks (it failed before because 'PT' !== 'EN').
+export type Translation = (typeof translations)[Lang];

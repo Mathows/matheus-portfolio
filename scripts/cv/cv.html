@@ -27,7 +27,7 @@
       .contact span + span::before { content: '·'; margin: 0 5pt; color: #b08d57; }
 
       h2 {
-        margin: 8.5pt 0 3.5pt;
+        margin: 7.5pt 0 3pt;
         font-size: 8.6pt;
         font-weight: 600;
         letter-spacing: 0;
@@ -36,7 +36,7 @@
       }
       p { color: #2f343a; }
 
-      .item + .item { margin-top: 7pt; }
+      .item + .item { margin-top: 6pt; }
       .item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
       .item-title { font-size: 10.4pt; font-weight: 600; color: #111; }
       .item-title .muted { font-weight: 400; color: #4b5057; }
@@ -108,16 +108,16 @@
         <li>Multi-tenant clinic dashboard and patient portal, with data isolated per clinic in the API and by Row-Level Security.</li>
         <li>Prevented double booking at the database level with an exclusion constraint, safe under simultaneous requests.</li>
         <li>Limited patient data by role and ran an internal penetration test: 78 simulated attacks, all blocked after fixes.</li>
-        <li>Deployed staging with Docker (non-root), Render and Cloudflare: custom domain, HTTPS, automated deploys.</li>
+        <li>Deployed with Docker (non-root), Render and Cloudflare: auto deploys, HSTS, security headers, uptime alerts.</li>
       </ul>
-      <div class="tech"><b>Stack:</b> .NET 10 API, Blazor WebAssembly, PostgreSQL (Supabase), EF Core, SignalR, xUnit, Docker, Cloudflare, Render</div>
+      <div class="tech"><b>Stack:</b> .NET 10 API, Blazor WebAssembly, PostgreSQL (Supabase), EF Core, SignalR, xUnit, Docker, Cloudflare, Render, UptimeRobot</div>
     </div>
     <div class="item">
       <div class="item-head">
         <div class="item-title">Vieira Solutions <span class="muted">· solutionsvieira.com.br</span></div>
       </div>
       <ul>
-        <li>Agency website in production, with database-backed lead capture and automated e-mails.</li>
+        <li>Agency website in production on Cloudflare Pages, with database-backed lead capture and automated e-mails.</li>
       </ul>
       <div class="tech"><b>Stack:</b> .NET 10 API, Blazor WebAssembly, MudBlazor, EF Core, SQL Server, MailKit</div>
     </div>
@@ -133,10 +133,11 @@
 
     <h2>Skills</h2>
     <dl class="skills">
-      <dt>Back-end</dt><dd>C#, .NET, ASP.NET Core, Entity Framework Core, Dapper, REST APIs</dd>
+      <dt>Back-end</dt><dd>C#, .NET, ASP.NET Core, Entity Framework Core, Dapper, REST APIs, SignalR</dd>
       <dt>Front-end</dt><dd>Blazor (WebAssembly &amp; Server), React, TypeScript, MudBlazor, DevExpress</dd>
       <dt>Data</dt><dd>SQL Server (T-SQL, procedures, triggers, indexing, locking, tuning), PostgreSQL, NHibernate</dd>
-      <dt>Cloud &amp; Tools</dt><dd>Azure, Docker, Cloudflare, Git, .NET MAUI</dd>
+      <dt>Cloud &amp; DevOps</dt><dd>Azure, Docker, Cloudflare, Render, UptimeRobot, Git, .NET MAUI</dd>
+      <dt>Security</dt><dd>Row-Level Security, JWT, rate limiting, CORS, HSTS/CSP headers, LGPD</dd>
       <dt>Languages</dt><dd>Portuguese (native) · English (basic, currently studying)</dd>
     </dl>
 

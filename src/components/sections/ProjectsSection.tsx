@@ -29,7 +29,7 @@ const ProjectsSection = () => {
         '/images/projects/vieira-ai/02-agendamento.jpg',
         '/images/projects/vieira-ai/03-dados-paciente.jpg',
       ],
-      tech: ['.NET 10', 'Blazor WASM', 'PostgreSQL', 'Supabase', 'Docker', 'Cloudflare', 'Render', 'xUnit'],
+      tech: ['.NET 10', 'Blazor WASM', 'MudBlazor', 'SignalR', 'PostgreSQL', 'Supabase', 'Docker', 'Cloudflare', 'Render', 'UptimeRobot', 'xUnit'],
       // Private repository and test environment: no public link on purpose.
       github: '',
       live: '',
@@ -38,7 +38,7 @@ const ProjectsSection = () => {
     {
       ...t.projects.vieira,
       images: ['/images/projects/vieira-hero.jpg'],
-      tech: ['.NET 10', 'Blazor WASM', 'MudBlazor', 'EF Core', 'SQL Server', 'MailKit'],
+      tech: ['.NET 10', 'Blazor WASM', 'MudBlazor', 'EF Core', 'SQL Server', 'MailKit', 'Cloudflare Pages'],
       github: '',
       live: 'https://solutionsvieira.com.br/',
     },

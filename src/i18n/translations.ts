@@ -194,7 +194,7 @@ export const translations = {
         title: 'Postgraduate Specialization in Database Administration',
         school: 'Estácio',
         year: '2026 — 2027',
-        note: 'In progress · expected completion in 2027',
+        note: 'In progress · completion in September 2027',
       },
       degree: {
         title: 'Technologist Degree in Systems Analysis and Development',
@@ -450,7 +450,7 @@ export const translations = {
         title: 'Pós-graduação em Administração de Banco de Dados',
         school: 'Estácio',
         year: '2026 — 2027',
-        note: 'Em andamento · conclusão prevista para 2027',
+        note: 'Em andamento · conclusão em setembro de 2027',
       },
       degree: {
         title: 'Tecnólogo em Análise e Desenvolvimento de Sistemas',

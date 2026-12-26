@@ -52,10 +52,22 @@ const ProjectsSection = () => {
         '/images/projects/alvorada-coffee/04-metodos.jpg',
         '/images/projects/alvorada-coffee/05-reserva.jpg',
       ],
-      tech: ['HTML', 'CSS', 'JavaScript', 'Canvas', 'Node.js', 'FFmpeg', 'Cloudflare Pages', '.NET 10'],
+      tech: ['HTML', 'CSS', 'JavaScript', 'Canvas', 'Node.js', 'FFmpeg', 'Cloudflare Pages', '.NET 10', 'EF Core', 'PostgreSQL'],
       github: 'https://github.com/Mathows/alvorada-coffee',
       live: 'https://alvorada-coffee.pages.dev/',
       inProgress: true,
+    },
+    {
+      ...t.projects.pizza1000,
+      images: [
+        '/images/projects/pizza1000/01-inicio.webp',
+        '/images/projects/pizza1000/02-cardapio.webp',
+        '/images/projects/pizza1000/03-reservas.webp',
+        '/images/projects/pizza1000/04-painel.webp',
+      ],
+      tech: ['.NET 10', 'ASP.NET Core', 'EF Core', 'SQL Server', 'JavaScript', 'xUnit', 'Docker', 'GitHub Actions'],
+      github: 'https://github.com/Mathows/Pizza1000',
+      live: '',
     },
     {
       ...t.projects.dima,

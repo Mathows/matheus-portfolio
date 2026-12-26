@@ -180,7 +180,19 @@ export const translations = {
           "Menu filtered by category and a booking form with email delivery and a WhatsApp shortcut (demo mode)",
           "Performance: the animation only runs when needed, WebP images, long-lived caching, and support for reduced-motion settings",
           "Media pipeline in Node.js (FFmpeg and Sharp) that extracts and optimizes the video frames; photos generated with AI",
-          ".NET 10 back end under construction, starting with the menu and bookings",
+          "Back end built with .NET 10, EF Core and PostgreSQL: menu, bookings with opening-hours rules, and an admin area; deployment is the next step",
+        ],
+      },
+      pizza1000: {
+        name: "Pizza1000 — Pizzeria Website and Bookings",
+        category: "Web",
+        desc: "Full stack project for a fictional pizzeria, with a menu, table booking on a floor map and an admin panel with login.",
+        highlights: [
+          "Menu with search, category filter and price by size",
+          "No double booking: a unique index in the database rejects the second request, tested with eight simultaneous requests",
+          "Admin panel with login to manage pizzas and photos and to look up and cancel bookings",
+          "Uploads checked by file content, not by extension, and a request limit per IP",
+          "35 automated tests (xUnit) covering the business rules and the full API, run on GitHub Actions",
         ],
       },
       vieira: {
@@ -448,7 +460,19 @@ export const translations = {
           "Cardápio com filtro por categoria e formulário de reserva com envio por e-mail e atalho para o WhatsApp (modo demonstração)",
           "Performance: a animação só roda quando necessário, imagens WebP, cache longo e respeito a quem prefere menos movimento",
           "Pipeline de mídia em Node.js (FFmpeg e Sharp) que extrai e otimiza os quadros do vídeo; fotos geradas com IA",
-          "Back-end em .NET 10 em construção, começando pelo cardápio e pelas reservas",
+          "Back-end feito com .NET 10, EF Core e PostgreSQL: cardápio, reservas com regras de horário e área administrativa; a publicação é o próximo passo",
+        ],
+      },
+      pizza1000: {
+        name: "Pizza1000 — Site e Reservas de Pizzaria",
+        category: "Web",
+        desc: "Projeto full stack de uma pizzaria fictícia, com cardápio, reserva de mesa em um mapa do salão e painel administrativo com login.",
+        highlights: [
+          "Cardápio com busca, filtro por categoria e preço por tamanho",
+          "Sem reserva dupla: um índice único no banco recusa o segundo pedido, testado com oito pedidos simultâneos",
+          "Painel com login para cadastrar pizzas e fotos e para consultar e cancelar reservas",
+          "Upload conferido pelo conteúdo do arquivo, não pela extensão, e limite de pedidos por IP",
+          "35 testes automatizados (xUnit) das regras de negócio e da API completa, executados no GitHub Actions",
         ],
       },
       vieira: {

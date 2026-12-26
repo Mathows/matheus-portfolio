@@ -55,6 +55,7 @@ const Home = () => {
     { ...t.projects.vieiraAi, href: '#projetos' },
     { ...t.projects.vieira, href: 'https://solutionsvieira.com.br/' },
     { ...t.projects.alvorada, href: 'https://alvorada-coffee.pages.dev/' },
+    { ...t.projects.pizza1000, href: 'https://github.com/Mathows/Pizza1000' },
     { ...t.projects.dima, href: 'https://github.com/Mathows/dima-controle-financeiro' },
   ];
 

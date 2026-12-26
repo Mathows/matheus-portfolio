@@ -184,7 +184,7 @@ export const translations = {
         ],
       },
       pizza1000: {
-        name: "Pizza1000 — Pizzeria Website and Bookings",
+        name: "Pizza 1000 — Pizzeria Website and Bookings",
         category: "Web",
         desc: "Full stack project for a fictional pizzeria, with a menu, table booking on a floor map and an admin panel with login.",
         highlights: [
@@ -464,7 +464,7 @@ export const translations = {
         ],
       },
       pizza1000: {
-        name: "Pizza1000 — Site e Reservas de Pizzaria",
+        name: "Pizza 1000 — Site e Reservas de Pizzaria",
         category: "Web",
         desc: "Projeto full stack de uma pizzaria fictícia, com cardápio, reserva de mesa em um mapa do salão e painel administrativo com login.",
         highlights: [

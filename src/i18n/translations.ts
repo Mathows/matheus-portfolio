@@ -172,7 +172,7 @@ export const translations = {
         ],
       },
       alvorada: {
-        name: "Alvorada Coffee — Café Website (concept)",
+        name: "Alvorada Coffee — Café Website",
         category: "Web",
         desc: "Concept website for a fictional specialty coffee shop, with a scroll-driven opening, a filterable menu and table booking. Live on Cloudflare Pages.",
         highlights: [
@@ -452,7 +452,7 @@ export const translations = {
         ],
       },
       alvorada: {
-        name: "Alvorada Coffee — Site de Cafeteria (conceito)",
+        name: "Alvorada Coffee — Site de Cafeteria",
         category: "Web",
         desc: "Projeto conceitual de site para uma cafeteria fictícia de cafés especiais, com abertura animada pela rolagem, cardápio com filtro e reserva de mesa. Publicado no Cloudflare Pages.",
         highlights: [

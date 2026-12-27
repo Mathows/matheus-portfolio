@@ -77,7 +77,7 @@ const ProjectsSection = () => {
         '/images/projects/dima/03-dashboard-expenses.jpg',
         '/images/projects/dima/04-history.jpg',
       ],
-      tech: ['.NET 8', 'Blazor WASM', 'MudBlazor', 'EF Core', 'SQL Server', 'Stripe'],
+      tech: ['.NET 8', 'Blazor WASM', '.NET MAUI', 'MudBlazor', 'EF Core', 'SQL Server', 'Stripe'],
       github: 'https://github.com/Mathows/dima-controle-financeiro',
       live: '',
     },

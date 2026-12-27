@@ -72,6 +72,21 @@ const ExperienceSection = () => {
           ))}
         </div>
       </div>
+
+      <div className="mt-14 border-l border-gold/50 pl-6">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h3 className="text-2xl font-light text-foreground">{exp.company}</h3>
+          <span className="font-mono text-xs uppercase tracking-[0.2em] text-gold-light">
+            {exp.previous.period}
+          </span>
+        </div>
+        <p className="mt-1 font-mono text-xs uppercase tracking-[0.2em] text-foreground-muted">
+          {exp.previous.role} · {exp.location}
+        </p>
+        <p className="mt-6 max-w-3xl text-[15px] leading-relaxed text-foreground-muted">
+          {exp.previous.summary}
+        </p>
+      </div>
     </Section>
   );
 };

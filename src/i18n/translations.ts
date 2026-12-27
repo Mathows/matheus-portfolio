@@ -1,7 +1,18 @@
 export type Lang = 'en' | 'pt';
 
-// Professional experience counted from 2022, so the intro never goes stale
-const yearsOfExperience = new Date().getFullYear() - 2022;
+// Developer experience counted from March 2024, so the intro never goes stale
+const developerSince = { year: 2024, month: 2 }; // month is zero-based
+const now = new Date();
+const monthsAsDeveloper =
+  (now.getFullYear() - developerSince.year) * 12 + now.getMonth() - developerSince.month;
+
+// Past 6 extra months it rounds up: 2y7m to 3y0m is "3", 3y1m to 3y6m is "more than 3"
+const experienceYears = (moreThan: string) => {
+  const years = Math.floor(monthsAsDeveloper / 12);
+  const extraMonths = monthsAsDeveloper % 12;
+  if (extraMonths === 0) return `${years}`;
+  return extraMonths > 6 ? `${years + 1}` : `${moreThan} ${years}`;
+};
 
 export const translations = {
   en: {
@@ -22,7 +33,7 @@ export const translations = {
       greeting: 'Welcome.',
       role: 'Full Stack .NET Developer',
       intro1:
-        `My name is Matheus Alexandre, a full stack developer based in Brazil. For the past ${yearsOfExperience} years I've built modern, high-performance applications with C#, .NET, SQL Server, React and Blazor.`,
+        `My name is Matheus Alexandre, a full stack developer based in Brazil. For ${experienceYears('more than')} years I've built modern, high-performance applications with C#, .NET, SQL Server, React and Blazor.`,
       intro2:
         "I'm passionate about clean architecture, performant systems and well-crafted, intuitive user experiences.",
       projectsTitle: 'Projects',
@@ -35,7 +46,7 @@ export const translations = {
       title: 'About',
       heading: 'Full Stack .NET Developer',
       body1:
-        'I started in 2022 maintaining legacy systems and found out I enjoy exactly the hard part: tracking down the root cause of a bug, understanding a business rule in depth and turning a slow routine into an instant one.',
+        'I joined IT in 2022, working with computer networks, and studied programming until I became a developer in 2024. I found out I enjoy exactly the hard part: tracking down the root cause of a bug, understanding a business rule in depth and turning a slow routine into an instant one.',
       body2:
         "I feel at home in the .NET ecosystem — C#, ASP.NET, Entity Framework and NHibernate — and in relational databases, especially SQL Server: data modeling, stored procedures, query tuning and diagnosing concurrency issues. Today I bring that foundation to modern projects with .NET 10, Blazor and PostgreSQL, and I also take care of shipping and running them: Docker, Cloudflare, monitoring and security.",
     },
@@ -73,7 +84,12 @@ export const translations = {
       title: 'Experience',
       role: 'Full Stack Developer',
       company: 'Titaniumfix',
-      period: '2022 — Present',
+      period: 'Mar 2024 — Present',
+      previous: {
+        role: 'IT Assistant',
+        period: 'Mar 2022 — Mar 2024',
+        summary: 'I worked with computer networks and studied programming in parallel, which led to the developer role.',
+      },
       location: 'On-site',
       summary:
         "I develop and maintain the company's internal systems: an ERP covering the full commercial cycle (orders, inventory, finance and billing) and an integrated fiscal and financial platform for e-invoicing (NF-e), bank slips and receivables.",
@@ -163,11 +179,12 @@ export const translations = {
       dima: {
         name: 'Dima — Personal Finance',
         category: 'Finance',
-        desc: 'A full stack personal finance app to track income and expenses, visualize spending and unlock premium features.',
+        desc: 'A full stack personal finance app to track income and expenses, visualize spending and unlock premium features. Based on the Full Stack .NET course by balta.io.',
         highlights: [
           'Income & expense tracking organized by custom categories',
           'Interactive dashboard with monthly charts (income vs. expenses, by category)',
           'Premium plan with real Stripe payment integration',
+          'Android app in .NET MAUI Blazor Hybrid, sharing the core library with the web version',
           'Full stack: Blazor WebAssembly SPA + .NET 8 API + EF Core + SQL Server',
         ],
       },
@@ -302,7 +319,7 @@ export const translations = {
       greeting: 'Olá.',
       role: 'Desenvolvedor Full Stack .NET',
       intro1:
-        `Meu nome é Matheus Alexandre, desenvolvedor full stack baseado no Brasil. Há ${yearsOfExperience} anos construo aplicações modernas e performáticas com C#, .NET, SQL Server, React e Blazor.`,
+        `Meu nome é Matheus Alexandre, desenvolvedor full stack baseado no Brasil. Há ${experienceYears('mais de')} anos construo aplicações modernas e performáticas com C#, .NET, SQL Server, React e Blazor.`,
       intro2:
         'Sou apaixonado por arquitetura limpa, sistemas performáticos e experiências de usuário bem construídas e intuitivas.',
       projectsTitle: 'Projetos',
@@ -315,7 +332,7 @@ export const translations = {
       title: 'Sobre',
       heading: 'Desenvolvedor Full Stack .NET',
       body1:
-        'Comecei em 2022 mantendo sistemas legados e descobri que gosto justamente da parte difícil: investigar a causa de um bug, entender a fundo uma regra de negócio e transformar uma rotina lenta em instantânea.',
+        'Entrei na área de TI em 2022, trabalhando com redes de computadores, e estudei programação até me tornar desenvolvedor em 2024. Descobri que gosto justamente da parte difícil: investigar a causa de um bug, entender a fundo uma regra de negócio e transformar uma rotina lenta em instantânea.',
       body2:
         'Me sinto em casa no ecossistema .NET — C#, ASP.NET, Entity Framework e NHibernate — e em bancos de dados relacionais, especialmente SQL Server: modelagem, stored procedures, otimização de consultas e diagnóstico de problemas de concorrência. Hoje levo essa base para projetos modernos com .NET 10, Blazor e PostgreSQL, cuidando também da publicação e da operação: Docker, Cloudflare, monitoramento e segurança.',
     },
@@ -353,7 +370,12 @@ export const translations = {
       title: 'Experiência',
       role: 'Desenvolvedor Full Stack',
       company: 'Titaniumfix',
-      period: '2022 — Atual',
+      period: 'Mar 2024 — Atual',
+      previous: {
+        role: 'Assistente de TI',
+        period: 'Mar 2022 — Mar 2024',
+        summary: 'Trabalhei com redes de computadores e estudei programação em paralelo, o que me levou à vaga de desenvolvedor.',
+      },
       location: 'Presencial',
       summary:
         'Desenvolvo e mantenho os sistemas internos da empresa: um ERP que cobre todo o ciclo comercial (pedidos, estoque, financeiro e faturamento) e uma plataforma fiscal e financeira integrada para emissão de NF-e, boletos e contas a receber.',
@@ -443,11 +465,12 @@ export const translations = {
       dima: {
         name: 'Dima — Controle Financeiro',
         category: 'Finanças',
-        desc: 'Aplicação full stack de gestão financeira pessoal para controlar receitas e despesas, visualizar gastos e desbloquear recursos premium.',
+        desc: 'Aplicação full stack de gestão financeira pessoal para controlar receitas e despesas, visualizar gastos e desbloquear recursos premium. Baseada no curso Full Stack .NET do balta.io.',
         highlights: [
           'Controle de receitas e despesas organizado por categorias personalizadas',
           'Dashboard interativo com gráficos mensais (receitas x despesas, por categoria)',
           'Plano premium com integração real de pagamentos via Stripe',
+          'App Android em .NET MAUI Blazor Hybrid, com a mesma biblioteca central da versão web',
           'Full stack: SPA em Blazor WebAssembly + API .NET 8 + EF Core + SQL Server',
         ],
       },

@@ -64,19 +64,19 @@ export const translations = {
         },
         {
           title: 'Databases',
-          items: ['SQL Server (T-SQL, stored procedures, query tuning)', 'PostgreSQL', 'Supabase', 'Data modeling', 'Concurrency and locking'],
+          items: ['SQL Server (T-SQL, stored procedures, query tuning)', 'PostgreSQL', 'Supabase', 'Data modeling', 'Concurrency and locking', 'Automated database tests (PostgreSQL in Docker)'],
         },
         {
           title: 'Cloud & DevOps',
-          items: ['Docker', 'Cloudflare (DNS, Pages, HTTPS)', 'Render', 'Azure', 'Automated deployments', 'Git & GitHub (branch → QA → production)', 'Uptime monitoring (UptimeRobot)'],
+          items: ['Docker', 'Cloudflare (DNS, Pages, HTTPS)', 'Render', 'Azure', 'Automated deployments', 'Git & GitHub (branch → QA → production)', 'Uptime monitoring (UptimeRobot)', 'Infrastructure as code (Render Blueprint)'],
         },
         {
           title: 'Security',
-          items: ['Row-Level Security (multi-tenant)', 'JWT authentication', 'Rate limiting & CORS', 'Security headers (HSTS, CSP)', 'Secrets management', 'LGPD-oriented design', 'Internal penetration testing'],
+          items: ['Row-Level Security (multi-tenant)', 'JWT authentication', 'Rate limiting & CORS', 'Security headers (HSTS, CSP)', 'Secrets management', 'LGPD-oriented design', 'Internal penetration testing', 'Least-privilege database roles', 'Rate limiting by real client IP behind a proxy'],
         },
         {
           title: 'Quality & more',
-          items: ['Unit testing (xUnit)', 'Root cause analysis', 'Performance tuning', '.NET MAUI', 'Java'],
+          items: ['Unit testing (xUnit)', 'Root cause analysis', 'Performance tuning', '.NET MAUI', 'Java', 'Integration testing (ASP.NET Core)'],
         },
       ],
     },
@@ -350,19 +350,19 @@ export const translations = {
         },
         {
           title: 'Banco de dados',
-          items: ['SQL Server (T-SQL, stored procedures, otimização)', 'PostgreSQL', 'Supabase', 'Modelagem de dados', 'Concorrência e travas'],
+          items: ['SQL Server (T-SQL, stored procedures, otimização)', 'PostgreSQL', 'Supabase', 'Modelagem de dados', 'Concorrência e travas', 'Testes automatizados de banco (PostgreSQL no Docker)'],
         },
         {
           title: 'Cloud & DevOps',
-          items: ['Docker', 'Cloudflare (DNS, Pages, HTTPS)', 'Render', 'Azure', 'Deploy automático', 'Git & GitHub (branch → QA → produção)', 'Monitoramento (UptimeRobot)'],
+          items: ['Docker', 'Cloudflare (DNS, Pages, HTTPS)', 'Render', 'Azure', 'Deploy automático', 'Git & GitHub (branch → QA → produção)', 'Monitoramento (UptimeRobot)', 'Infraestrutura como código (Render Blueprint)'],
         },
         {
           title: 'Segurança',
-          items: ['Row-Level Security (multi-tenant)', 'Autenticação JWT', 'Rate limiting e CORS', 'Cabeçalhos de segurança (HSTS, CSP)', 'Gestão de segredos', 'Projeto pensado para a LGPD', 'Teste de invasão interno'],
+          items: ['Row-Level Security (multi-tenant)', 'Autenticação JWT', 'Rate limiting e CORS', 'Cabeçalhos de segurança (HSTS, CSP)', 'Gestão de segredos', 'Projeto pensado para a LGPD', 'Teste de invasão interno', 'Usuário de banco com privilégio mínimo', 'Rate limiting pelo IP real atrás de proxy'],
         },
         {
           title: 'Qualidade e outras',
-          items: ['Testes de unidade (xUnit)', 'Análise de causa raiz', 'Otimização de performance', '.NET MAUI', 'Java'],
+          items: ['Testes de unidade (xUnit)', 'Análise de causa raiz', 'Otimização de performance', '.NET MAUI', 'Java', 'Testes de integração (ASP.NET Core)'],
         },
       ],
     },
